@@ -21,12 +21,12 @@ dashboard.section.header.val = {
 }
 dashboard.section.buttons.val = {
   dashboard.button('f', '󰮗  > Find file', ':cd $HOME | Telescope find_files<CR>'),
-  dashboard.button('g', '  > Find text', ':Telescope live_grep<CR>'),
-  dashboard.button('r', '  > Recent', ':Telescope oldfiles<CR>'),
-  dashboard.button('e', '  > New file', ':ene <BAR> startinsert <CR>'),
+  dashboard.button('g', '  > Find text', ':Telescope live_grep<CR>'),
+  dashboard.button('r', '  > Recent', ':Telescope oldfiles<CR>'),
+  dashboard.button('e', '  > New file', ':ene <BAR> startinsert <CR>'),
   dashboard.button('s', '󰁯  > Restore session', ":lua require('persistence').load()<CR>"),
   dashboard.button('l', '󰦛  > Last session', ":lua require('persistence').load { last = true }<CR>"),
-  dashboard.button('c', '  > Settings', ':e $MYVIMRC | :cd %:p:h | wincmd k | pwd<CR>'),
+  dashboard.button('c', '  > Settings', ':e $MYVIMRC | :cd %:p:h | wincmd k | pwd<CR>'),
   dashboard.button('m', '󰏖  > Manage LSP servers', ':Mason<CR>'),
   dashboard.button('q', '󰅚  > Quit NVIM', ':qa<CR>'),
 }
