@@ -1,6 +1,3 @@
-return {
-  "nandoolle/claude-code.nvim",
-  config = function()
-    require("claude-code").setup()
-  end,
-}
+-- DISABLED: github.com/nandoolle/claude-code.nvim no longer exists (404), so vim.pack cannot install it.
+-- vim.pack.add { 'https://github.com/nandoolle/claude-code.nvim' }
+-- require('claude-code').setup()

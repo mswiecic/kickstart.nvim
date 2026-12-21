@@ -1,4 +1,2 @@
 -- Hyperfocus writing in nvim
-return {
-  'junegunn/limelight.vim',
-}
+vim.pack.add { 'https://github.com/junegunn/limelight.vim' }

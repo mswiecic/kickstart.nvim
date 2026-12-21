@@ -1,4 +1,2 @@
--- Ditraction free writing in nvim
-return {
-  'junegunn/goyo.vim',
-}
+-- Distraction free writing in nvim
+vim.pack.add { 'https://github.com/junegunn/goyo.vim' }
