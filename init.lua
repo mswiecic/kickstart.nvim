@@ -241,7 +241,7 @@ do
   -- vim.keymap.set("n", "<C-S-k>", "<C-w>K", { desc = "Move window to the upper" })
 
   -- Quit like in LazyVim
-  vim.keymap.set('n', '<leader>qq', '<Cmd>qa!<CR>', { desc = 'Quit Neovim, discarding changes' })
+  vim.keymap.set('n', '<leader>qq', '<Cmd>qa<CR>', { desc = 'Quit Neovim' })
 
   -- [[ Basic Autocommands ]]
   --  See `:help lua-guide-autocommands`
