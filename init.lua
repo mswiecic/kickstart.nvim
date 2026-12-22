@@ -431,6 +431,29 @@ do
   -- If you want to see what colorschemes are already installed, you can use `:Telescope colorscheme`.
   vim.pack.add { { src = gh 'catppuccin/nvim', name = 'catppuccin' } }
 
+  -- Lean on italics and a distinct colour per identifier kind, the way IntelliJ
+  -- does: out of the box every local variable renders as plain body text.
+  require('catppuccin').setup {
+    styles = {
+      comments = { 'italic' },
+      types = { 'italic' },
+    },
+    custom_highlights = function(c)
+      return {
+        ['@lsp.type.parameter'] = { fg = c.maroon, italic = true },
+        ['@lsp.type.variable'] = { fg = c.rosewater, italic = true },
+        ['@lsp.type.property'] = { fg = c.lavender },
+        ['@lsp.type.class'] = { fg = c.yellow, italic = true },
+        ['@lsp.type.interface'] = { fg = c.yellow, italic = true },
+        ['@lsp.type.enum'] = { fg = c.yellow, italic = true },
+        -- Occurrences of the identifier under the cursor, as IntelliJ boxes them
+        LspReferenceText = { bg = c.surface1 },
+        LspReferenceRead = { bg = c.surface1 },
+        LspReferenceWrite = { bg = c.surface1, bold = true },
+      }
+    end,
+  }
+
   -- Load the colorscheme here.
   -- Like many other themes, this one has different styles, and you could load
   -- any other, such as 'tokyonight-storm', 'tokyonight-moon', or 'tokyonight-day'.
